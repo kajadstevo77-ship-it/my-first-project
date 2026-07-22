@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    background: #a9caab;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.todo-container{
+    width: 500px;
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+#dateTime{
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"]{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #4caf50;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background: #3cbe41;
+}
+
+.task-summary{
+    margin-top: 20px;
+    padding: 10px;
+    background: #eeeeee;
+    border-radius: 5px;
+}
+
+.task-summary h3{
+    margin: 5px 0;
+    color: #333;
+}
+
+hr{
+    margin: 20px 0;
+}
+
+h2{
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.task-buttons{
+    display: flex;
+    gap: 8px;
+}
+
+.complete-btn{
+    background: royalblue;
+    width: auto;
+    padding: 8px 12px;
+}
+
+.complete-btn:hover{
+    background: #1d4ed8;
+}
+
+.delete-btn{
+    background: crimson;
+    width: auto;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover{
+    background: darkred;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: gray;
+}

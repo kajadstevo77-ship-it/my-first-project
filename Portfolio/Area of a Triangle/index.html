@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AREA OF DIFFERENT SHAPES</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  
+    <div class="triangle-form">
+        <form id="triangle-form">
+            <h2>AREA OF A TRIANGLE</h2>
+            <label for="Base Length">Base</label>
+            <input type="number" id="base" name="b" required>
+
+            <label for="Height Length">Height</label>
+            <input type="number" id="base" name="h" required>
+        </form>
+
+        <button onclick="CalculateTriangle()">Calculate</button>
+
+        <p id="result"></p>
+
+    </div>
+
+<div class="trapezium-form">
+
+    <form id="trapezium-form">
+
+        <h2>AREA OF A TRAPEZIUM</h2>
+
+        <label for="base1">First Base</label>
+        <input type="number" id="base1" name="b1" required>
+
+        <label for="base2">Second Base</label>
+        <input type="number" id="base2" name="b2" required>
+
+        <label for="theight">Height</label>
+        <input type="number" id="theight" name="h" required>
+
+    </form>
+
+    <button type="button" onclick="CalculateTrapezium()">Calculate</button>
+
+    <p id="trapeziumResult"></p>
+
+</div>
+
+<div class="circle-form">
+
+    <form id="circle-form">
+
+        <h2>AREA OF A CIRCLE</h2>
+
+        <label for="radius">Radius</label>
+        <input type="number" id="radius" name="r" required>
+    </form>
+
+    <button type="button" onclick="CalculateCircle()">
+        Calculate
+    </button>
+
+    <p id="circleResult"></p>
+
+</div>
+
+<div class="pentagon-form">
+
+    <form id="pentagon-form">
+
+        <h2>AREA OF A PENTAGON</h2>
+
+        <label for="side">Side Length</label>
+        <input type="number" id="side" name="s" required>
+    </form>
+
+    <button type="button" onclick="CalculatePentagon()">Calculate</button>
+
+    <p id="pentagonResult"></p>
+
+</div>
+
+<div class="decagon-form">
+    <form id="decagon-form">
+
+        <h2>AREA OF A DECAGON</h2>
+
+        <label for="dside">Side Length</label>
+        <input type="number" id="dside" name="s" required>
+
+    </form>
+
+    <button type="button" onclick="CalculateDecagon()">Calculate</button>
+
+    <p id="decagonResult"></p>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+
+</html>
